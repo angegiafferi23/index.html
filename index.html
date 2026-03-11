@@ -1,13 +1,378 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<title>Mon premier site</title>
-</head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+  <!-- SEO -->
+  <title>Anne Augrand — Psychologue à Lyon | Cabinet de psychologie</title>
+  <meta name="description" content="Anne Augrand, psychologue clinicienne à Lyon (69002). Consultations pour adultes et adolescents : anxiété, stress, burn-out, difficultés relationnelles. Prise de rendez-vous au 04 72 34 56 78." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.anne-augrand-psychologue.fr/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Anne Augrand — Psychologue à Lyon" />
+  <meta property="og:description" content="Cabinet de psychologie à Lyon. Accompagnement bienveillant pour adultes et adolescents." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+
+  <!-- Données structurées Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Psychologist",
+    "name": "Anne Augrand",
+    "description": "Psychologue clinicienne à Lyon, spécialisée dans l'accompagnement des adultes et adolescents.",
+    "url": "https://www.anne-augrand-psychologue.fr",
+    "telephone": "+33472345678",
+    "email": "contact@anne-augrand-psychologue.fr",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 rue de la Paix",
+      "addressLocality": "Lyon",
+      "postalCode": "69002",
+      "addressCountry": "FR"
+    },
+    "openingHours": ["Mo-Fr 09:00-19:00", "Sa 09:00-13:00"],
+    "priceRange": "55€ – 70€"
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
 <body>
 
-<h1>Bienvenue sur mon projet 🚀</h1>
-<p>Déployé avec GitHub et Vercel</p>
+  <!-- Lien d'accessibilité -->
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
+  <!-- ═══════════════════════════════════════════
+       EN-TÊTE
+  ════════════════════════════════════════════ -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Anne Augrand Psychologue — Accueil">
+        <span class="site-logo__name">Anne Augrand</span>
+        <span class="site-logo__title">Psychologue · Lyon</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="mainNav" role="navigation" aria-label="Navigation principale">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="consultations.html">Consultations</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="contact.html" class="btn btn--primary">Prendre rendez-vous</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════
+         SECTION HERO
+    ════════════════════════════════════════════ -->
+    <section class="hero" aria-label="Présentation">
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__tag">Cabinet de psychologie — Lyon 2e</span>
+          <h1 class="hero__title">
+            Un espace pour prendre soin<br>de votre vie intérieure
+          </h1>
+          <p class="hero__lead">
+            Je suis Anne Augrand, psychologue clinicienne à Lyon. Je vous accompagne avec bienveillance et professionnalisme dans les moments difficiles, pour vous aider à retrouver votre équilibre et votre confiance en vous.
+          </p>
+          <div class="hero__actions">
+            <a href="contact.html" class="btn btn--primary btn--lg">Prendre rendez-vous</a>
+            <a href="a-propos.html" class="btn btn--outline btn--lg">En savoir plus</a>
+          </div>
+        </div>
+
+        <div class="hero__image-wrap" aria-hidden="true">
+          <div class="hero__photo">
+            <!-- Remplacer par une vraie photo : <img src="images/anne-augrand.jpg" alt="Anne Augrand, psychologue à Lyon"> -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+            <span class="hero__photo-label">Photo d'Anne Augrand<br><small>© À remplacer</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SPÉCIALITÉS (chips)
+    ════════════════════════════════════════════ -->
+    <section class="specialties" aria-label="Domaines de spécialité">
+      <div class="container">
+        <span class="specialty-chip">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          Anxiété &amp; stress
+        </span>
+        <span class="specialty-chip">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          Dépression
+        </span>
+        <span class="specialty-chip">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Relations &amp; famille
+        </span>
+        <span class="specialty-chip">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          Burn-out professionnel
+        </span>
+        <span class="specialty-chip">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Confiance en soi
+        </span>
+        <span class="specialty-chip">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Deuil &amp; séparation
+        </span>
+        <span class="specialty-chip">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Adolescents
+        </span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION "POURQUOI CONSULTER"
+    ════════════════════════════════════════════ -->
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="why-title">Pourquoi consulter un psychologue ?</h2>
+          <p class="section__subtitle">Consulter est un acte de courage et de bienveillance envers soi-même. Il n'y a pas besoin d'être "au bout du rouleau" pour chercher de l'aide.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-item fade-in">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <div class="why-item__text">
+              <h4>Vous traversez une période difficile</h4>
+              <p>Stress intense, épuisement, anxiété, tristesse persistante… Un accompagnement professionnel peut vous aider à sortir de ces cycles.</p>
+            </div>
+          </div>
+
+          <div class="why-item fade-in">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="why-item__text">
+              <h4>Vos relations vous pèsent</h4>
+              <p>Conflits répétitifs, isolement, difficultés à vous affirmer… La thérapie vous aide à mieux comprendre vos schémas relationnels.</p>
+            </div>
+          </div>
+
+          <div class="why-item fade-in">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <div class="why-item__text">
+              <h4>Vous vous sentez bloqué(e)</h4>
+              <p>Prise de décision difficile, peur du changement, manque de sens… Je vous aide à y voir plus clair et à avancer.</p>
+            </div>
+          </div>
+
+          <div class="why-item fade-in">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="why-item__text">
+              <h4>Vous souhaitez mieux vous connaître</h4>
+              <p>La thérapie n'est pas réservée aux crises. C'est aussi un espace de croissance personnelle pour mieux se comprendre.</p>
+            </div>
+          </div>
+
+          <div class="why-item fade-in">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <div class="why-item__text">
+              <h4>Votre enfant ou adolescent souffre</h4>
+              <p>Phobies scolaires, problèmes de comportement, mal-être… J'accompagne les jeunes dans un cadre sécurisant et adapté.</p>
+            </div>
+          </div>
+
+          <div class="why-item fade-in">
+            <div class="why-item__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div class="why-item__text">
+              <h4>Vous vivez un deuil ou une transition</h4>
+              <p>Perte d'un proche, séparation, retraite, maladie… Ces événements méritent un espace d'écoute et de soutien.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION CONFIANCE
+    ════════════════════════════════════════════ -->
+    <section class="trust-section" aria-labelledby="trust-title">
+      <div class="container">
+        <h2 id="trust-title">Un cadre confidentiel et bienveillant</h2>
+        <p>
+          Chaque séance se déroule dans un espace sécurisé, sans jugement. La confidentialité est une valeur fondamentale de ma pratique. Vous êtes libre d'aller à votre rythme. Mon rôle est de vous accompagner, pas de vous guider vers une destination toute faite.
+        </p>
+        <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center;">
+          <a href="consultations.html" class="btn btn--outline" style="color:#fff; border-color:rgba(255,255,255,0.6);">Découvrir les consultations</a>
+          <a href="contact.html" class="btn btn--accent">Prendre rendez-vous</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION INFOS PRATIQUES
+    ════════════════════════════════════════════ -->
+    <section class="section section--alt" aria-labelledby="info-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="info-title">Informations pratiques</h2>
+          <p class="section__subtitle">Tout ce qu'il faut savoir avant de prendre rendez-vous</p>
+        </div>
+
+        <div class="info-cards">
+          <div class="info-card fade-in">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h4>Durée des séances</h4>
+            <p>50 minutes par séance,<br>1 heure pour le premier entretien</p>
+          </div>
+
+          <div class="info-card fade-in">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h4>Tarifs</h4>
+            <p>De 55 € à 70 €<br>selon le type de consultation</p>
+          </div>
+
+          <div class="info-card fade-in">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            </div>
+            <h4>Paiement</h4>
+            <p>Chèque, espèces<br>ou virement bancaire</p>
+          </div>
+
+          <div class="info-card fade-in">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h4>Localisation</h4>
+            <p>12 rue de la Paix<br>69002 Lyon</p>
+          </div>
+
+          <div class="info-card fade-in">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h4>Horaires</h4>
+            <p>Lun–Ven : 9h–19h<br>Sam : 9h–13h</p>
+          </div>
+
+          <div class="info-card fade-in">
+            <div class="info-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16z"/></svg>
+            </div>
+            <h4>Contact</h4>
+            <p>04 72 34 56 78<br>contact@anne-augrand-psychologue.fr</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CTA FINAL
+    ════════════════════════════════════════════ -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container text-center">
+        <h2 id="cta-title">Prêt(e) à faire le premier pas ?</h2>
+        <p style="max-width:520px; margin:var(--space-sm) auto var(--space-lg); color:var(--color-text-light); font-size:1.05rem;">
+          Prendre rendez-vous est simple. Appelez-moi ou remplissez le formulaire de contact. Je vous répondrai dans les 24 heures.
+        </p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="tel:+33472345678" class="btn btn--outline">
+            &#128222; 04 72 34 56 78
+          </a>
+          <a href="contact.html" class="btn btn--primary btn--lg">Formulaire de contact</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       PIED DE PAGE
+  ════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Anne Augrand</h3>
+          <p>Psychologue clinicienne à Lyon</p>
+          <p class="footer-desc">
+            J'offre un espace de parole sécurisé et confidentiel pour vous accompagner dans votre cheminement personnel. Cabinet situé dans le 2e arrondissement de Lyon, accessible en transports en commun.
+          </p>
+          <div class="adeli-badge" aria-label="Numéro ADELI enregistré">
+            &#10003; N° ADELI : 69 03 1234 5 · RPPS enregistré
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="consultations.html">Consultations</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Spécialités</h4>
+          <ul>
+            <li><a href="consultations.html">Anxiété &amp; stress</a></li>
+            <li><a href="consultations.html">Burn-out</a></li>
+            <li><a href="consultations.html">Dépression</a></li>
+            <li><a href="consultations.html">Adolescents</a></li>
+            <li><a href="consultations.html">Relations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address>
+            12 rue de la Paix<br>
+            69002 Lyon<br><br>
+            <a href="tel:+33472345678" style="color:rgba(255,255,255,0.65);">04 72 34 56 78</a><br>
+            <a href="mailto:contact@anne-augrand-psychologue.fr" style="color:rgba(255,255,255,0.65);">contact@anne-augrand-psychologue.fr</a><br><br>
+            Lun–Ven : 9h–19h<br>
+            Sam : 9h–13h
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2024 Anne Augrand — Psychologue à Lyon. Tous droits réservés.</span>
+        <span>
+          <a href="#">Mentions légales</a> &nbsp;·&nbsp;
+          <a href="#">Politique de confidentialité</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
