@@ -1,13 +1,407 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<title>Mon premier site</title>
-</head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+  <!-- SEO -->
+  <title>Anne Augrand — Psychologue à Viroflay | Traumatisme, Accident de la route</title>
+  <meta name="description"
+    content="Anne Augrand, psychologue libérale à Viroflay (78). Spécialisée dans l'accompagnement des personnes victimes de traumatismes liés à un accident de la route, une maladie grave ou un choc psychologique. Prise de rendez-vous par téléphone." />
+  <meta name="keywords"
+    content="psychologue Viroflay, psychologue traumatisme Viroflay, psychologue accident de la route Viroflay, accompagnement traumatisme maladie Viroflay, PTSD Viroflay, Anne Augrand psychologue" />
+  <meta name="author" content="Anne Augrand" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Anne Augrand — Psychologue à Viroflay" />
+  <meta property="og:description" content="Accompagnement psychologique des personnes victimes de traumatismes, accidents de la route et maladies graves. Cabinet à Viroflay (78)." />
+  <meta property="og:locale"      content="fr_FR" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Psychologist",
+    "name": "Anne Augrand",
+    "description": "Psychologue libérale spécialisée dans l'accompagnement des traumatismes (accident de la route, maladie grave, choc psychologique).",
+    "telephone": "+33675520985",
+    "address": { "@type": "PostalAddress", "addressLocality": "Viroflay", "addressCountry": "FR" },
+    "areaServed": "Viroflay",
+    "url": "https://anne-augrand-psychologue.netlify.app"
+  }
+  </script>
+</head>
 <body>
 
-<h1>Bienvenue sur mon projet 🚀</h1>
-<p>Déployé avec GitHub et Vercel</p>
+  <!-- ============================
+       NAVIGATION
+       ============================ -->
+  <nav class="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Anne Augrand, Psychologue — Accueil">
+        <span class="nav-logo-name">Anne Augrand</span>
+        <span class="nav-logo-title">Psychologue — Viroflay</span>
+      </a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" role="menubar">
+        <li role="none"><a href="index.html"          class="nav-link" role="menuitem">Accueil</a></li>
+        <li role="none"><a href="a-propos.html"       class="nav-link" role="menuitem">À propos</a></li>
+        <li role="none"><a href="accompagnement.html" class="nav-link" role="menuitem">Accompagnement</a></li>
+        <li role="none"><a href="tarifs.html"         class="nav-link" role="menuitem">Tarifs</a></li>
+        <li role="none"><a href="contact.html"        class="nav-link nav-link-cta" role="menuitem">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
+  <!-- ============================
+       HERO
+       ============================ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg-img" role="presentation" aria-hidden="true"></div>
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Psychologue libérale à Viroflay
+        </div>
+        <h1 id="hero-title">
+          Reprendre pied après<br>
+          <span>un traumatisme</span>
+        </h1>
+        <p class="hero-desc">
+          Vous avez traversé un accident grave, une maladie qui a tout changé,
+          ou un choc qui ne passe pas. Anne Augrand, psychologue à Viroflay,
+          vous accompagne avec bienveillance vers une reconstruction durable.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:0675520985" class="btn btn-primary btn-lg btn-call" aria-label="Appeler Anne Augrand pour prendre rendez-vous">
+            <!-- Phone icon -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.1 10.81 19.79 19.79 0 01.07 2.18 2 2 0 012.06 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Appeler pour un rendez-vous
+          </a>
+          <a href="contact.html" class="btn btn-outline btn-lg">
+            Envoyer un message
+          </a>
+        </div>
+        <div class="hero-info">
+          <div class="hero-info-icon" aria-hidden="true">📞</div>
+          <div>
+            <strong>Prise de rendez-vous par téléphone</strong>
+            <p>Le 06 75 52 09 85 — Cabinet à Viroflay (78)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card">
+          <img
+            src="https://images.unsplash.com/photo-1518495973542-4542adfd23dc?w=700&q=80&fit=crop"
+            alt="Lumière apaisante à travers des feuilles — symbole de sérénité et de reconstruction"
+            width="700" height="420"
+            loading="eager"
+          />
+          <div class="hero-card-tag">
+            <p>Spécialiste en</p>
+            <strong>Trauma &amp; Reconstruction psychologique</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       POURQUOI CONSULTER ?
+       ============================ -->
+  <section class="section section-white" id="pourquoi" aria-labelledby="section-pourquoi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Pourquoi consulter ?</span>
+        <h2 id="section-pourquoi">Certaines épreuves laissent des traces invisibles</h2>
+        <p>Un traumatisme ne se voit pas toujours de l'extérieur, mais il peut changer profondément votre quotidien. Vous n'êtes pas seul(e).</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">🚗</div>
+          <h3>Après un accident de la route</h3>
+          <p>Flashbacks, peur de reprendre le volant, anxiété persistante… un accident grave impacte bien au-delà du physique. Un suivi psychologique aide à retrouver la sécurité intérieure.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon card-icon-green" aria-hidden="true">🏥</div>
+          <h3>Après une maladie grave</h3>
+          <p>Annonce d'un diagnostic lourd, hospitalisations, sentiment de vulnérabilité : la maladie bouscule l'identité et l'avenir. L'accompagnement psychologique vous aide à traverser ces bouleversements.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon card-icon-accent" aria-hidden="true">🧠</div>
+          <h3>Stress post-traumatique (PTSD)</h3>
+          <p>Reviviscences, hypervigilance, troubles du sommeil, évitement… ces symptômes sont des réponses normales à un événement anormal. Ils se travaillent avec un professionnel formé.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">💙</div>
+          <h3>Reconstruction psychologique</h3>
+          <p>Reprendre confiance en soi et en la vie après un grand traumatisme est un processus progressif. Anne Augrand vous accompagne à votre rythme, sans jamais brusquer les choses.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon card-icon-green" aria-hidden="true">👨‍👩‍👧</div>
+          <h3>Soutien aux proches</h3>
+          <p>Être proche d'une personne gravement accidentée ou malade est aussi une épreuve. Les proches peuvent également bénéficier d'un espace de parole et de soutien.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon card-icon-accent" aria-hidden="true">🌱</div>
+          <h3>Reprise d'une vie épanouie</h3>
+          <p>L'objectif de chaque suivi est de vous aider à retrouver un équilibre, un sentiment de sécurité, et la capacité à vous projeter sereinement dans l'avenir.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       PRÉSENTATION
+       ============================ -->
+  <section class="section section-alt" aria-labelledby="section-presentation">
+    <div class="container">
+      <div class="feature-block">
+        <div class="feature-img">
+          <img
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=80&fit=crop&crop=top"
+            alt="Espace de consultation calme et bienveillant"
+            width="700" height="400"
+            loading="lazy"
+          />
+        </div>
+        <div class="feature-text">
+          <span class="section-label">À propos d'Anne Augrand</span>
+          <h2 id="section-presentation">Une psychologue engagée auprès des grands blessés</h2>
+          <p>
+            Anne Augrand est psychologue libérale à Viroflay (78), spécialisée dans
+            l'accompagnement des personnes ayant vécu un traumatisme psychologique
+            majeur : accident de la route, accident grave, annonce d'une maladie lourde.
+          </p>
+          <p>
+            Forte d'une formation clinique approfondie et d'une pratique centrée sur
+            le trauma, elle propose un espace d'écoute sécurisé, bienveillant et
+            structuré, adapté à la singularité de chaque patient.
+          </p>
+          <ul aria-label="Points clés de l'approche">
+            <li><span class="feature-check" aria-hidden="true">✓</span> Écoute attentive et sans jugement</li>
+            <li><span class="feature-check" aria-hidden="true">✓</span> Approche intégrative centrée sur le trauma</li>
+            <li><span class="feature-check" aria-hidden="true">✓</span> Rythme adapté à chaque patient</li>
+            <li><span class="feature-check" aria-hidden="true">✓</span> Cabinet confidentiel à Viroflay</li>
+          </ul>
+          <div class="mt-32 flex flex-wrap gap-16">
+            <a href="a-propos.html" class="btn btn-primary">En savoir plus</a>
+            <a href="tel:0675520985" class="btn btn-outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.1 10.81 19.79 19.79 0 01.07 2.18 2 2 0 012.06 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              06 75 52 09 85
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       DOMAINES D'ACCOMPAGNEMENT
+       ============================ -->
+  <section class="section section-green" aria-labelledby="section-domaines">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Domaines d'accompagnement</span>
+        <h2 id="section-domaines">Des situations qui méritent une attention spécialisée</h2>
+        <p>Chaque parcours est unique. Anne Augrand intervient sur un ensemble de problématiques étroitement liées au traumatisme et à la reconstruction psychologique.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="cards-grid">
+        <div class="highlight-box">
+          <h3>🚗 Accident de la route</h3>
+          <p class="mt-8">Victimes directes, passagers, témoins : l'accident de la route peut générer un état de stress post-traumatique durable, même sans blessure physique visible.</p>
+        </div>
+        <div class="highlight-box green">
+          <h3>🏥 Grands traumatisés</h3>
+          <p class="mt-8">Personnes gravement blessées, hospitalisées longuement, confrontées à un handicap ou une convalescence difficile : l'accompagnement psychologique est un pilier de la guérison.</p>
+        </div>
+        <div class="highlight-box accent">
+          <h3>⚕️ Traumatisme lié à la maladie</h3>
+          <p class="mt-8">Cancer, maladie chronique grave, annonce d'un diagnostic bouleversant : la maladie est aussi un traumatisme psychique qui nécessite un soutien adapté.</p>
+        </div>
+        <div class="highlight-box">
+          <h3>😰 État de stress post-traumatique</h3>
+          <p class="mt-8">Flashbacks, cauchemars, hypervigilance, dissociation : ces symptômes reconnus du PTSD peuvent être traités efficacement grâce à un suivi spécialisé.</p>
+        </div>
+        <div class="highlight-box green">
+          <h3>🌿 Deuil et perte brutale</h3>
+          <p class="mt-8">La perte soudaine d'un proche dans un accident ou lors d'une maladie grave peut plonger dans un deuil complexe. Un espace de parole aide à traverser cette épreuve.</p>
+        </div>
+        <div class="highlight-box accent">
+          <h3>💪 Reprise de confiance</h3>
+          <p class="mt-8">Retrouver confiance en son corps, en sa capacité à conduire, à travailler, à s'engager dans la vie : un objectif central du suivi proposé.</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-48">
+        <a href="accompagnement.html" class="btn btn-primary btn-lg">Découvrir l'accompagnement</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       INFORMATIONS PRATIQUES
+       ============================ -->
+  <section class="section section-white" id="infos" aria-labelledby="section-infos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Informations pratiques</span>
+        <h2 id="section-infos">Tout ce que vous devez savoir avant de prendre contact</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px,1fr))">
+        <div class="card text-center">
+          <div class="card-icon" style="margin:0 auto 20px;" aria-hidden="true">📍</div>
+          <h3>Cabinet</h3>
+          <p>À Viroflay (78220), dans les Yvelines, facilement accessible en voiture et en transports en commun depuis Versailles et Paris.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card-icon card-icon-green" style="margin:0 auto 20px;" aria-hidden="true">⏱️</div>
+          <h3>Durée des séances</h3>
+          <p>Les séances durent environ <strong>50 minutes</strong>. La fréquence est définie ensemble selon vos besoins et votre rythme.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card-icon card-icon-accent" style="margin:0 auto 20px;" aria-hidden="true">💶</div>
+          <h3>Tarif</h3>
+          <p>Séance à <strong>60 €</strong>. Règlement en espèces ou par chèque à l'issue de chaque séance. Certaines mutuelles remboursent partiellement.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card-icon" style="margin:0 auto 20px;" aria-hidden="true">📞</div>
+          <h3>Rendez-vous</h3>
+          <p>La prise de rendez-vous s'effectue <strong>uniquement par téléphone</strong> au <a href="tel:0675520985" style="color:var(--primary);font-weight:700;">06 75 52 09 85</a>.</p>
+        </div>
+      </div>
+
+      <div class="phone-banner mt-48" role="complementary" aria-label="Prise de rendez-vous">
+        <div class="phone-banner-text">
+          <h3>Prendre rendez-vous par téléphone</h3>
+          <p>Je vous répondrai dans les meilleurs délais. Si vous tombez sur le répondeur, laissez un message, je rappelle.</p>
+        </div>
+        <div>
+          <p class="phone-banner-number" aria-label="Numéro de téléphone">06 75 52 09 85</p>
+          <a href="tel:0675520985" class="btn btn-primary btn-call mt-16" aria-label="Appeler maintenant">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.1 10.81 19.79 19.79 0 01.07 2.18 2 2 0 012.06 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Appeler maintenant
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       CITATION
+       ============================ -->
+  <section class="section section-alt" aria-label="Citation">
+    <div class="container">
+      <div class="quote-block">
+        <span class="quote-mark" aria-hidden="true">"</span>
+        <p class="quote-text">
+          Chaque personne porte en elle les ressources nécessaires pour surmonter les épreuves de la vie.
+          Mon rôle est de vous aider à les retrouver, à votre rythme et dans un espace de confiance totale.
+        </p>
+        <p class="quote-author">— Anne Augrand, Psychologue à Viroflay</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       CTA FINAL
+       ============================ -->
+  <section class="cta-banner" aria-labelledby="cta-title">
+    <div class="container">
+      <span class="section-label" style="color:rgba(255,255,255,.7);">Première étape</span>
+      <h2 id="cta-title">Faire le premier pas</h2>
+      <p>
+        Oser appeler ou envoyer un message, c'est déjà un acte de courage.
+        Je vous accueille avec discrétion, bienveillance et sans jugement.
+      </p>
+      <div class="btn-group">
+        <a href="tel:0675520985" class="btn btn-white btn-lg btn-call" aria-label="Appeler Anne Augrand au 06 75 52 09 85">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.1 10.81 19.79 19.79 0 01.07 2.18 2 2 0 012.06 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          06 75 52 09 85
+        </a>
+        <a href="contact.html" class="btn btn-outline" style="border-color:rgba(255,255,255,.6);color:var(--white);" onmouseover="this.style.background='rgba(255,255,255,.15)'" onmouseout="this.style.background='transparent'">
+          Envoyer un message
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+       ============================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">Anne Augrand</p>
+          <p class="footer-subtitle">Psychologue — Viroflay</p>
+          <p>Cabinet à Viroflay (78220), Yvelines.</p>
+          <p>Spécialisée dans l'accompagnement des traumatismes liés aux accidents de la route, aux maladies graves et aux chocs psychologiques.</p>
+          <div class="mt-16">
+            <a href="https://www.linkedin.com/in/anne-giafferi-13230841"
+               target="_blank" rel="noopener noreferrer"
+               class="linkedin-btn"
+               aria-label="Voir le profil LinkedIn d'Anne Augrand">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="accompagnement.html">Accompagnement</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Prendre rendez-vous</h4>
+          <p>La prise de rendez-vous s'effectue par téléphone :</p>
+          <a href="tel:0675520985" class="footer-phone" aria-label="Appeler le 06 75 52 09 85">06 75 52 09 85</a>
+          <p>Cabinet à Viroflay (78220)</p>
+          <p style="margin-top:12px;">
+            <a href="contact.html" style="color:var(--primary-light);">Formulaire de contact →</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Anne Augrand — Psychologue à Viroflay. Tous droits réservés.</p>
+        <p>
+          <a href="a-propos.html">À propos</a> ·
+          <a href="contact.html">Contact</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
